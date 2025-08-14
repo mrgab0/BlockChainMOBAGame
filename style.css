@@ -1,0 +1,31 @@
+.tower-number-label {
+    position: absolute;
+    color: white;
+    font-size: 36px;
+    font-weight: bold;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+    transform: translate(-50%, -50%); /* Center the label */
+    pointer-events: none; /* Allow clicks to pass through */
+    z-index: 10; /* Ensure it's above other elements */
+}
+
+.waypoint-label {
+    position: absolute;
+    color: #000000;
+    font-size: 22px;
+    font-family: sans-serif;
+    text-shadow: -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff;
+    transform: translate(-50%, -150%); /* Center and position above the marker */
+    pointer-events: none;
+    z-index: 11;
+}
+
+.grid-label {
+    position: absolute;
+    color: #ffffff;
+    font-size: 20px;
+    font-family: sans-serif;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 12;
+}
